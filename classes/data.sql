@@ -1,0 +1,10 @@
+INSERT INTO School (id, name, age, marks, Sub, per) VALUES (1, 'Alice', 18, 450, 'Math', 90);
+INSERT INTO School (id, name, age, marks, Sub, per) VALUES (2, 'Bob', 19, 430, 'Computer', 86);
+INSERT INTO School (id, name, age, marks, Sub, per) VALUES (3, 'Charlie', 17, 410, 'History', 82);
+INSERT INTO School (id, name, age, marks, Sub, per) VALUES (4, 'David', 18, 470, 'Physics', 94);
+INSERT INTO School (id, name, age, marks, Sub, per) VALUES (5, 'Eva', 20, 400, 'Chemistry', 80);
+INSERT INTO School (id, name, age, marks, Sub, per) VALUES (6, 'Frank', 21, 385, 'Biology', 94);
+INSERT INTO School (id, name, age, marks, Sub, per) VALUES (7, 'Grace', 22, 495, 'English', 99);
+INSERT INTO School (id, name, age, marks, Sub, per) VALUES (8, 'Hannah', 20, 420, 'Chemistry', 84);
+INSERT INTO School (id, name, age, marks, Sub, per) VALUES (9, 'Ian', 22, 440, 'Computer', 88);
+INSERT INTO School (id, name, age, marks, Sub, per) VALUES (10, 'Jack', 18, 460, 'Economics', 92);
